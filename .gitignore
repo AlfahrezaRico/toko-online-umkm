@@ -1,0 +1,10 @@
+# Binary hasil build
+toko-online-umkm
+*.exe
+
+# Environment / rahasia lokal
+.env
+
+# Editor
+.vscode/
+.idea/
